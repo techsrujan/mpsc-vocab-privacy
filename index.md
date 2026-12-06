@@ -16,4 +16,4 @@ This app is intended for competitive exam aspirants aged 13 and older and does n
 Any future updates to this privacy policy will be posted on this page with an updated effective date.
 
 ## Contact
-If you have any questions about this Privacy Policy, contact the developer at: **techsrujan@gmail.com**
+If you have any questions about this Privacy Policy, contact the developer at: **tech.ai.srujan@gmail.com**
